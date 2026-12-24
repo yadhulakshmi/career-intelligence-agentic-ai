@@ -1,0 +1,20 @@
+# Data, model and asset credits
+
+This repository has no project-wide license grant. The following credits describe third-party materials and their respective terms. Review the applicable license and notice files before redistributing dependency bundles, weights or data.
+
+## Data and models
+
+- **Occupational data.** This project adapts the [O*NET® 29.3 Database](https://www.onetcenter.org/db_releases.html) by the U.S. Department of Labor, Employment and Training Administration, developed by the National Center for O*NET Development, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). O*NET® is a trademark of USDOL/ETA. Career Growth Tracker AI selected five families, joined occupation descriptions to technology skills by SOC code, normalized aliases, derived binary tool features and aggregated results. USDOL/ETA has neither approved nor tested the changes. See the [data card](architecture.md#data-card-and-validation) and [database terms](https://www.onetcenter.org/license_db.html).
+- **Embeddings.** [Sentence Transformers all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41) is Apache 2.0. The local download uses the quantized AVX2 ONNX variant and its matching tokenizer.
+- **Transfer experiment.** [Google BERT Tiny](https://huggingface.co/google/bert_uncased_L-2_H-128_A-2/tree/30b0a37ccaaa32f332884b96992754e246e48c5f) is Apache 2.0. The offline experiment updates the final projection and classification head. Neither the downloaded weights nor the derived weights are included here.
+- **OCR.** [RapidOCR](https://github.com/RapidAI/RapidOCR) and [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) use Apache 2.0 for their code. The installed RapidOCR package supplies converted PP-OCRv4 detection and recognition weights. Verify the model-specific conversion and licensing notices before any separate redistribution. Retain applicable license, copyright and NOTICE files and identify modified Apache-licensed files.
+- **Job listings.** The [Remotive public API](https://github.com/remotive-com/remote-jobs-api) supplies remote opportunities. The app names Remotive, links to each source listing and uses a six-hour refresh interval with a stale fallback up to 24 hours. Remotive advises at most four requests daily and prohibits syndication to third-party job boards or collecting signups to reveal listings. Review access and caching before public hosting. The gallery excludes the live listing.
+- **Knowledge base.** The educational notes and checklists are project-authored. Links to publisher documentation provide references. The public index does not mirror those external pages.
+
+## Interface and dependencies
+
+- [Manrope](https://github.com/sharanda/manrope) by the Manrope Project Authors comes through Fontsource Variable under SIL OFL 1.1. Keep the copyright and OFL text with any redistributed font files.
+- [Lucide](https://lucide.dev/license) uses ISC with MIT terms for Feather-derived portions. Retain the Lucide Contributors and Cole Bemis notices with redistributed icons.
+- The project uses local SVG artwork and an OpenAI-generated staircase and Monstera image, compressed to WebP. The screenshots show fictional accounts and public interface views. The project owner should confirm publication rights for the artwork and screenshots.
+- React, Vite, FastAPI, PyMongo and other dependencies have independent terms. Consult the [frontend lock](../frontend/package-lock.json) and [Python pins](../backend/requirements.txt) alongside their installed notices. Examples include MIT for React and FastAPI, Apache 2.0 for PyMongo and BSD-3-Clause for scikit-learn. PDFium includes separate notices. MongoDB Community Server is a separately installed service under [SSPL](https://www.mongodb.com/legal/licensing/server-side-public-license).
+- The README uses [Shields.io](https://shields.io/) for static technology labels. These badges describe the stack and do not attest to a build, deployment or certification.

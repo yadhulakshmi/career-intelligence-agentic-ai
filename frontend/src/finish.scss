@@ -1,0 +1,310 @@
+body,
+:root,
+.portal,
+.ascent,
+body
+  :is(
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    button,
+    p,
+    input,
+    select,
+    textarea,
+    label,
+    small,
+    sub,
+    strong,
+    summary,
+    a,
+    svg text,
+    em,
+    span,
+    article,
+    aside,
+    footer,
+    section,
+    div
+  ) {
+  font-family: "Manrope Variable", system-ui, sans-serif !important;
+}
+body :is(pre, code, code span) {
+  font-family: Consolas, monospace !important;
+}
+.ascent h1,
+.portal h1,
+.portal h2,
+.ascent h2,
+.studio h2,
+.career h2 {
+  font-weight: 720;
+  line-height: 1.13;
+  letter-spacing: -0.052em;
+}
+.ascent h1 {
+  font-size: clamp(3rem, 5.5vw, 5.65rem);
+}
+.ascent em {
+  font-style: normal;
+}
+.portal h1 {
+  font-size: clamp(1.85rem, 3vw, 3.05rem);
+}
+.finish {
+  overflow-wrap: anywhere;
+}
+.finish h2 {
+  font-size: clamp(1.55rem, 2.5vw, 2.4rem);
+}
+.finish .panel {
+  margin: 16px 0;
+  min-width: 0;
+}
+.finish :is(input:not([type="checkbox"]), select, textarea) {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  padding: 12px;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  margin: 7px 0 16px;
+  font-size: 0.94rem;
+}
+.finish label {
+  display: block;
+  font-weight: 680;
+  margin-top: 12px;
+}
+.finish input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+}
+.finish button:not(.primary),
+.turn button {
+  color: var(--accent);
+  margin: 7px 4px 7px 0;
+}
+.finish .actions {
+  margin: 10px 0;
+}
+.fieldgrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.trail,
+.picks,
+.heat {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 15px 0;
+}
+.trail {
+  background: var(--wash);
+  border-radius: 14px;
+  padding: 15px 21px;
+}
+.picks > * {
+  font-size: 0.86rem;
+  border: 1px solid var(--line);
+  padding: 10px;
+  border-radius: 9px;
+}
+.choice {
+  display: block;
+  text-align: left;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px;
+}
+.finish [aria-pressed="true"] {
+  background: var(--wash);
+  border: 1px solid var(--accent);
+}
+.finish .folio {
+  padding: 28px;
+  background: #102c28 url("/paths.svg") right top/180px auto no-repeat;
+  color: white;
+  border-radius: 20px;
+}
+.finish .folio :is(p, small) {
+  color: #bce8d5;
+}
+.finish progress {
+  accent-color: #087f68;
+  width: 100%;
+}
+.finish .board {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(245px, 1fr));
+  overflow: auto;
+  gap: 16px;
+  background: var(--wash);
+  border-radius: 18px;
+  padding: 18px;
+}
+.proof {
+  background: white;
+  color: #102c28;
+  padding: 32px;
+  min-height: 530px;
+  border-radius: 5px;
+  border-top: 6px solid #087f68;
+  box-shadow: var(--shadow);
+}
+.proof.Executive h2 {
+  background: #102c28;
+  color: white;
+  padding: 20px;
+}
+.proof.Minimal {
+  border: 0;
+}
+.papertext,
+.prose {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.heat span {
+  padding: 10px;
+  border-radius: 6px;
+  background: var(--wash);
+  font-size: 0.84rem;
+}
+.heat .lit {
+  color: white;
+  background: #08745f;
+}
+.ledger {
+  flex-wrap: wrap;
+}
+.finish .ledger strong {
+  font-size: 2rem;
+}
+.finish .ledger {
+  gap: 22px;
+}
+@media (max-width: 760px) {
+  .fieldgrid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .ascent h1 {
+    font-size: 11vw;
+  }
+  .portal h1 {
+    font-size: 1.85rem;
+  }
+  .ascent .bound {
+    max-width: 90%;
+  }
+  .studio aside {
+    max-height: none;
+  }
+}
+@media print {
+  body:has(.proof)
+    :is(
+      .rail,
+      header,
+      .finish > small,
+      .finish > h1,
+      .finish > .picks,
+      .splitview > .panel,
+      .splitview > section > :not(.proof),
+      .contextbar
+    ) {
+    display: none !important;
+  }
+  body:has(.proof) * {
+    visibility: hidden;
+  }
+  body .proof,
+  body .proof * {
+    visibility: visible !important;
+  }
+  .proof {
+    position: static;
+    min-height: 0;
+    box-shadow: none;
+    print-color-adjust: exact;
+  }
+  .content,
+  .workspace,
+  .finish,
+  .splitview,
+  main {
+    display: block !important;
+    overflow: visible !important;
+  }
+}
+.lesson-diagram {
+  margin: 16px 0;
+  padding: 16px;
+  background: var(--wash);
+  border-radius: 14px;
+}
+.lesson-diagram figcaption {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.lesson-edge {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr);
+  gap: 10px;
+  align-items: center;
+  margin: 7px 0;
+}
+.lesson-edge strong {
+  background: var(--surface, transparent);
+  border: 1px solid var(--line);
+  padding: 8px;
+  border-radius: 8px;
+}
+.lesson-edge span {
+  text-align: center;
+  color: var(--accent);
+}
+@media (max-width: 550px) {
+  .lesson-edge {
+    grid-template-columns: 1fr;
+  }
+  .lesson-edge span {
+    text-align: left;
+  }
+}
+.lesson-table {
+  overflow-x: auto;
+}
+.lesson-table table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.lesson-table :is(th, td) {
+  padding: 8px;
+  border: 1px solid var(--line);
+  text-align: left;
+}
+.document-preview .proof.ATS {
+  border: 1px solid var(--line);
+  font-size: 0.96rem;
+  box-shadow: none;
+}
+.document-preview .proof.Minimal {
+  padding: 24px;
+}
+.document-preview .picks button {
+  flex: 1 1 135px;
+  text-align: left;
+}
+.document-preview .proof section:last-child {
+  margin-bottom: 8px;
+}

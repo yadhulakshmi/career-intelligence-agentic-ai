@@ -1,0 +1,1244 @@
+:root,
+.portal {
+  --forest: #102c28;
+  --mint: #bce8d5;
+  --gold: #c4a36b;
+  --emerald: #087f68;
+  --radius: 14px;
+  --line: #d5ded7;
+  --shadow: 0 3px 14px #102c2807;
+  --accent: #076c58;
+  --muted: #4d625b;
+  --pad: clamp(18px, 2.1vw, 32px);
+}
+.portal.dark {
+  --paper: #182e29;
+  --bg: #0c211d;
+  --text: #f7f5ef;
+  --muted: #b9cec5;
+  --accent: #a6eace;
+  --line: #38564e;
+  --wash: #21463c;
+}
+body {
+  font-size: 15px;
+  line-height: 1.65;
+}
+:focus-visible {
+  outline: 3px solid #b58331;
+  outline-offset: 4px;
+}
+:is(button, a, input, select, textarea, summary) {
+  scroll-margin-top: 100px;
+}
+:is(input, select, textarea) {
+  min-width: 0;
+  max-width: 100%;
+  accent-color: var(--emerald);
+}
+:is(button, a, summary) {
+  touch-action: manipulation;
+}
+:is(button, a) svg {
+  vertical-align: middle;
+}
+button:disabled {
+  cursor: default;
+}
+a.primary,
+button.primary,
+.secondary {
+  border-radius: 9px;
+  font-weight: 750;
+}
+.primary,
+.ascent .primary {
+  background: #087863;
+}
+.primary:hover,
+.ascent .primary:hover {
+  background: #105446;
+  text-decoration: none;
+}
+.portal .MuiButton-contained {
+  box-shadow: none;
+}
+.portal h1,
+.content h1,
+.finish h1,
+.career h1,
+.portal .wizard h1 {
+  font-size: clamp(1.85rem, 2.7vw, 2.65rem);
+  font-weight: 760;
+  letter-spacing: -0.045em;
+  margin: 7px 0 20px;
+}
+.portal h2,
+.finish h2,
+.career h2,
+.studio h2 {
+  font-size: clamp(1.38rem, 1.8vw, 1.8rem);
+  letter-spacing: -0.035em;
+  font-weight: 730;
+  line-height: 1.25;
+}
+.portal h3 {
+  font-size: 1.1rem;
+  letter-spacing: -0.02em;
+}
+.portal small,
+.ascent small {
+  font-size: 0.72rem;
+  letter-spacing: 0.085em;
+  font-weight: 780;
+}
+.portal :is(input:not([type="checkbox"]), select, textarea) {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 11px 13px;
+  color: var(--text);
+}
+.portal :is(input, select, textarea):focus {
+  border-color: var(--accent);
+}
+.portal :is(input, textarea)::placeholder {
+  color: var(--muted);
+}
+.portal textarea {
+  resize: vertical;
+  line-height: 1.65;
+}
+.portal .panel,
+.portal .composer,
+.portal .turn,
+.portal .studio aside {
+  padding: var(--pad);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.portal .panel {
+  border: 1px solid var(--line);
+}
+.portal .panel h3:first-child,
+.portal .panel h2:first-child {
+  margin-top: 0;
+}
+.portal .panel p,
+.portal .turn p {
+  margin: 8px 0;
+}
+.portal .actions {
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.portal .fieldgrid,
+.portal .splitview,
+.portal .studio,
+.portal .columns {
+  gap: 22px;
+}
+.portal .splitview > *,
+.portal .studio > *,
+.portal .columns > *,
+.portal .dashgrid > * {
+  min-width: 0;
+}
+.portal .folio,
+.portal .destination,
+.portal .ledger,
+.portal .mapview {
+  border-radius: var(--radius);
+}
+.portal .folio {
+  background-color: #123a32;
+}
+.portal .folio p,
+.portal .folio small,
+.portal .destination p {
+  color: #d5eee4;
+}
+.portal .folio h2,
+.portal .destination h2 {
+  font-size: clamp(1.65rem, 2.5vw, 2.45rem);
+}
+.portal .folio .primary {
+  background: var(--mint);
+  color: var(--forest);
+}
+.portal .panel + .panel {
+  margin-top: 18px;
+}
+.portal :is(.panel, .turn, .studio aside) details {
+  padding: 14px 0;
+}
+.portal summary {
+  line-height: 1.5;
+  gap: 10px;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.portal details[open] > summary {
+  color: var(--accent);
+}
+.portal .turn,
+.portal .proof,
+.portal .panel,
+.portal .folio {
+  overflow-wrap: anywhere;
+}
+.portal .turn pre,
+.portal .finish pre {
+  max-width: 100%;
+  overflow: auto;
+  white-space: pre-wrap;
+}
+.portal .prose pre {
+  color: #e5f6ef;
+  background: var(--forest);
+  border-radius: 10px;
+}
+.portal .prose h4 {
+  margin: 20px 0 5px;
+  font-size: 1.1rem;
+}
+.portal .prose table {
+  font-size: 0.9rem;
+}
+.portal .turn .desklinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+.portal .turn .desklinks > * {
+  flex: 0 0 auto;
+  max-width: 100%;
+  overflow-wrap: normal;
+  font-size: 0.85rem;
+  margin: 0;
+  padding: 7px 12px;
+  color: var(--accent);
+  background: var(--wash);
+  border-radius: 8px;
+}
+.portal .turn h4 {
+  margin: 20px 0 2px;
+}
+.portal .turn > small {
+  color: var(--accent);
+}
+.portal .turn > h3 {
+  font-size: 1.22rem;
+}
+.portal .switchline {
+  background: var(--paper);
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  align-items: center;
+}
+.portal .composer .actions button,
+.portal .switchline button,
+.portal .picks button {
+  min-height: 38px;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+.portal .composer label {
+  align-items: flex-start;
+}
+.portal .composer label input[type="checkbox"] {
+  margin-top: 4px;
+}
+.portal .guide .studio {
+  grid-template-columns: minmax(0, 1.9fr) minmax(260px, 1fr);
+}
+.portal .guide .studio aside {
+  position: sticky;
+  top: 94px;
+}
+.research-index {
+  display: grid;
+  gap: 10px;
+  margin: 18px 0;
+}
+.research-index a {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+.portal .atlas .studio aside {
+  max-height: 650px;
+}
+.portal .mapview svg {
+  min-height: 300px;
+}
+.portal .mapview .actions button {
+  min-width: 40px;
+}
+.portal .mapview .vertex text {
+  font-weight: 700;
+}
+.portal .atlas .row {
+  gap: 14px;
+}
+.portal .atlas label select {
+  margin-left: 12px;
+}
+.portal .atlas > .row > * {
+  min-width: 0;
+}
+.portal .atlas aside .compare {
+  padding: 16px 0;
+}
+.portal .library .columns {
+  grid-template-columns: minmax(260px, 0.85fr) minmax(0, 1.6fr);
+}
+.portal .library .drop {
+  border: 1px dashed var(--accent);
+  border-radius: 14px;
+  padding: 32px 16px;
+}
+.portal .library .findings {
+  border-top: 4px solid var(--emerald);
+}
+.portal .findings blockquote {
+  background: var(--wash);
+  border-left: 3px solid var(--accent);
+  padding: 16px;
+}
+.portal .skillrow {
+  padding: 18px 0;
+}
+.portal .tools {
+  padding-bottom: 18px;
+}
+.portal .ledger {
+  padding: 22px 30px;
+  gap: 36px;
+}
+.portal .ledger strong,
+.portal .ring strong {
+  font-variant-numeric: tabular-nums;
+}
+.portal .career article.role {
+  border: 1px solid var(--line);
+  background: var(--paper);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  padding: 24px;
+}
+.portal .career .role strong {
+  color: var(--accent);
+  font-size: 1.45rem;
+}
+.portal .career .bench {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 8px 24px;
+  align-items: center;
+}
+.portal .career .bench sub {
+  grid-column: 1/-1;
+}
+.portal .career .compare {
+  padding: 12px 0;
+}
+.portal .meter {
+  height: 7px;
+}
+.portal .gapline {
+  padding: 18px 0;
+}
+.portal .gapline blockquote {
+  border-left: 3px solid var(--gold);
+  padding-left: 12px;
+}
+.portal .section-nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin: 14px 0 20px;
+}
+.portal .section-nav a {
+  font-size: 0.88rem;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 5px;
+}
+.portal :is(h2, h3, section, summary)[id] {
+  scroll-margin-top: 94px;
+}
+.portal .trail {
+  padding: 16px 20px;
+  background: var(--wash);
+  border-radius: 10px;
+}
+.portal .exam-sheet {
+  max-width: 920px;
+  margin: 24px auto;
+  box-shadow: 0 12px 40px #102c280c;
+}
+.portal .exam-sheet > .row {
+  position: sticky;
+  top: 68px;
+  background: var(--paper);
+  z-index: 1;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.portal .exam-sheet > .row strong {
+  font-size: 1.5rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+}
+.portal .exam-sheet .choice {
+  padding: 16px 20px;
+  line-height: 1.5;
+  border-radius: 9px;
+}
+.portal .exam-sheet .choice:hover,
+.portal .picks button:hover {
+  border-color: var(--accent);
+}
+.portal .exam-sheet .picks button {
+  min-width: 42px;
+}
+.portal .exam-legend {
+  font-size: 0.88rem;
+}
+.portal .document-library {
+  margin-bottom: 24px;
+}
+.portal .document-preview .proof {
+  box-shadow: 0 12px 40px #102c2816;
+  padding: clamp(20px, 3vw, 44px);
+  color: var(--forest);
+  background: white;
+  border-radius: 4px;
+}
+.portal .proof .papertext {
+  font-size: 14px;
+  line-height: 1.75;
+}
+.portal .proof h3 {
+  color: #075a48;
+  border-bottom: 1px solid #dae2dc;
+  padding-bottom: 6px;
+}
+.portal .proof.ATS h3 {
+  color: #182421;
+  border: none;
+}
+.portal .document-preview .picks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.portal .document-preview .picks button {
+  font-size: 0.82rem;
+  min-height: 84px;
+}
+.portal .document-preview .picks strong {
+  font-size: 1rem;
+}
+.portal .document-preview .picks button[aria-pressed="true"] {
+  box-shadow: inset 4px 0 var(--accent);
+}
+.portal .document-preview .proof.Executive h2 {
+  color: white;
+  padding: 20px;
+  background: #102c28;
+}
+.portal .page-interviews textarea {
+  min-height: 180px;
+}
+.portal .page-interviews .splitview > section:first-child {
+  border-top: 4px solid var(--emerald);
+}
+.portal .page-interviews .splitview > section:nth-child(2),
+.portal .page-personal-library .splitview > section:nth-child(2) {
+  background: var(--wash);
+}
+.portal .page-personal-library .compare,
+.portal .page-interviews .compare {
+  padding: 15px 10px;
+}
+.portal .page-personal-library .panel details p {
+  white-space: pre-wrap;
+}
+.portal .page-command fieldset,
+.portal .page-applications fieldset {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 14px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.portal .finish label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+.portal .finish input[type="checkbox"] {
+  flex-shrink: 0;
+  margin: 3px 0 0;
+}
+.portal .page-command pre {
+  font-size: 0.81rem;
+  background: var(--wash);
+  padding: 14px;
+  border-radius: 8px;
+}
+.portal .page-command .panel article {
+  border-left: 2px solid var(--accent);
+  padding: 3px 0 12px 18px;
+  margin-top: 16px;
+}
+.portal .page-command .panel article h3 {
+  margin-top: 0;
+}
+.portal .page-approvals .panel details,
+.portal .page-applications .panel details {
+  border-left: 3px solid var(--gold);
+  padding-left: 18px;
+}
+.portal .page-tasks .panel:has(> .actions) {
+  border-left: 3px solid var(--accent);
+}
+.portal .page-discover .finish article.panel {
+  border-left: 3px solid var(--emerald);
+  padding: 22px;
+}
+.portal .page-discover .finish article h3 {
+  margin: 8px 0;
+}
+.portal .page-progress progress,
+.portal .page-simulate progress {
+  height: 10px;
+}
+.portal .page-progress .heat span {
+  min-width: 32px;
+  text-align: center;
+}
+.portal .board {
+  grid-template-columns: repeat(11, minmax(230px, 1fr));
+  scroll-snap-type: x proximity;
+}
+.portal .board > section {
+  scroll-snap-align: start;
+}
+.portal .board > section > h3 {
+  font-size: 0.96rem;
+  margin: 0 0 10px;
+}
+.portal .board .panel {
+  padding: 16px;
+}
+.portal .settings-grid .panel:first-child {
+  background: var(--paper);
+}
+.portal .settings-grid .swatches i {
+  height: 90px;
+}
+.portal .wizard .stephead {
+  padding: 22px;
+  border-radius: 10px;
+}
+.portal .wizard .panel {
+  border-top: 0;
+}
+.portal .wizard .steps {
+  gap: 12px;
+}
+.portal .wizard .steps button {
+  padding: 10px 6px;
+}
+.portal .wizard .steps button[aria-current] {
+  color: var(--accent);
+  text-decoration: none;
+  background: var(--wash);
+  border-radius: 9px;
+}
+.portal .auth form {
+  max-width: 480px;
+}
+.portal .auth form h1 {
+  font-size: 2.1rem;
+}
+.auth-brand {
+  display: none;
+}
+.portal .auth aside > div {
+  border-radius: 12px;
+  border-left: 3px solid var(--gold);
+}
+.portal .auth aside h2 {
+  font-size: 2.25rem;
+}
+.portal .auth aside .brand {
+  color: white;
+}
+.portal .auth form .MuiButton-root {
+  min-height: 50px;
+}
+.portal .auth form .password input {
+  padding-right: 42px;
+}
+.workspace .content header {
+  position: sticky;
+  top: 0;
+  z-index: 8;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  padding: 12px 3.4%;
+  min-height: 68px;
+}
+.workspace .content main {
+  width: 100%;
+  max-width: 1440px;
+  padding: 32px 3.4% 60px;
+  margin: auto;
+}
+.workspace .content {
+  min-width: 0;
+}
+.workspace .rail aside,
+.MuiDrawer-root aside {
+  background: var(--forest);
+  color: white;
+  padding: 22px 14px;
+  scrollbar-width: thin;
+  scrollbar-color: #497366 transparent;
+}
+.workspace .rail aside .brand,
+.MuiDrawer-root aside .brand {
+  margin-bottom: 22px;
+}
+.workspace .rail nav,
+.MuiDrawer-root nav {
+  gap: 18px;
+  margin-top: 18px;
+}
+.workspace .rail nav section,
+.MuiDrawer-root nav section {
+  display: grid;
+  gap: 3px;
+}
+.workspace .rail nav small,
+.MuiDrawer-root nav small {
+  padding: 6px 12px;
+  color: #a5c7b9;
+  font-weight: 750;
+  font-size: 0.67rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.workspace .rail nav a,
+.MuiDrawer-root nav a {
+  font-size: 0.86rem;
+  color: #e0efe8;
+  gap: 12px;
+  border-radius: 8px;
+  padding: 9px 12px;
+  font-weight: 610;
+}
+.workspace .rail nav a:hover,
+.MuiDrawer-root nav a:hover {
+  background: #21483e;
+  text-decoration: none;
+}
+.workspace .rail nav a.active,
+.MuiDrawer-root nav a.active {
+  color: var(--forest);
+  background: var(--mint);
+  font-weight: 760;
+}
+.workspace .rail nav a svg,
+.MuiDrawer-root nav a svg {
+  width: 18px;
+  height: 18px;
+}
+.workspace .rail .search input,
+.MuiDrawer-root .search input {
+  padding-left: 40px;
+  background: #1d433b;
+  color: white;
+  border-color: #406057;
+}
+.workspace .rail .search input::placeholder,
+.MuiDrawer-root .search input::placeholder {
+  color: #c2dbcf;
+}
+.workspace.mini .rail nav {
+  gap: 10px;
+}
+.workspace.mini .rail nav a {
+  justify-content: center;
+}
+.workspace .shortcut {
+  font-size: 0.76rem;
+  min-height: 36px;
+}
+.portal .palette {
+  max-height: 65vh;
+  overflow-y: auto;
+}
+.portal .palette a {
+  padding: 8px 10px;
+  border-radius: 7px;
+}
+.portal .palette a:hover {
+  background: var(--wash);
+}
+.portal .pulse {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border: 1px solid var(--line);
+  background: var(--paper);
+  border-radius: var(--radius);
+  margin: 12px 0 22px;
+  overflow: hidden;
+}
+.portal .pulse a {
+  display: grid;
+  gap: 4px;
+  padding: 20px;
+  border-right: 1px solid var(--line);
+  color: var(--text);
+}
+.portal .pulse a:last-child {
+  border: none;
+}
+.portal .pulse a:hover {
+  background: var(--wash);
+  text-decoration: none;
+}
+.portal .pulse a small {
+  color: var(--muted);
+  letter-spacing: 0.01em;
+  font-size: 0.81rem;
+}
+.portal .pulse a strong {
+  font-size: 1.9rem;
+  font-variant-numeric: tabular-nums;
+}
+.portal .pulse a span {
+  font-size: 0.8rem;
+  color: var(--accent);
+}
+.portal .overview .destination {
+  padding: 32px;
+  background-color: #123e35;
+  background-size: auto 95%;
+}
+.portal .overview .destination .ring {
+  width: 118px;
+  height: 118px;
+}
+.portal .overview .definition {
+  padding: 14px 0 6px;
+}
+.portal .overview .desklinks {
+  gap: 8px;
+  margin: 16px 0;
+}
+.portal .overview .desklinks a {
+  border: 1px solid var(--line);
+  padding: 14px;
+  font-size: 0.82rem;
+  border-radius: 9px;
+}
+.portal .overview .dashgrid {
+  gap: 18px;
+}
+.portal .overview .focus {
+  border-radius: 11px;
+  padding: 18px 24px;
+}
+.portal .overview .intro h1 {
+  margin-bottom: 8px;
+}
+.portal .overview .dashgrid .panel {
+  padding: 24px;
+}
+.ascent .bound {
+  width: min(89%, 1240px);
+}
+.ascent header .bound {
+  height: 76px;
+}
+.ascent .summit {
+  grid-template-columns: 1.05fr 1fr;
+  gap: 5%;
+  padding: 54px 0 64px;
+}
+.ascent .summit h1 {
+  font-size: clamp(3rem, 5.2vw, 5.25rem);
+  line-height: 1.1;
+  letter-spacing: -0.06em;
+}
+.ascent .summit p {
+  max-width: 480px;
+}
+.ascent .sculpt {
+  border-radius: 22px;
+  box-shadow: 0 22px 72px #102c2817;
+}
+.ascent .float {
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 265px;
+}
+.ascent .float .row {
+  margin-top: 8px;
+}
+.ascent .float button {
+  min-width: 36px;
+  min-height: 36px;
+  justify-content: center;
+}
+.ascent h2 {
+  font-size: clamp(2rem, 3.8vw, 3.5rem);
+  line-height: 1.15;
+}
+.ascent .journey {
+  align-items: start;
+  gap: 4%;
+}
+.ascent .journey article,
+.ascent .samples article,
+.ascent .expedition .folio {
+  border-radius: 16px;
+}
+.ascent .journey button,
+.ascent .samples button {
+  font-weight: 670;
+}
+.ascent .pathway {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8%;
+  align-items: center;
+}
+.ascent .pathway article {
+  background: #102c28 url("/paths.svg") right top/220px auto no-repeat;
+  color: white;
+  padding: 44px;
+  border-radius: 16px;
+  min-height: 320px;
+}
+.ascent .pathway article > svg {
+  width: 40px;
+  height: 40px;
+  color: var(--mint);
+  display: block;
+  margin-bottom: 20px;
+}
+.ascent .pathway article small,
+.ascent .pathway article a {
+  color: var(--mint);
+}
+.ascent .pathway article h3 {
+  font-size: 1.9rem;
+  margin: 12px 0;
+}
+.ascent .pathway article p {
+  color: #d9e7df;
+  margin-bottom: 20px;
+}
+.ascent .pathnav {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 24px;
+}
+.ascent .pathnav button {
+  padding: 14px 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+}
+.ascent .pathnav [aria-pressed="true"] {
+  background: var(--mint);
+  border-color: #76bb9c;
+}
+.ascent .science > div {
+  gap: 36px;
+}
+.ascent .science article {
+  border-top-color: var(--gold);
+}
+.ascent .expedition {
+  gap: 8%;
+  align-items: center;
+}
+.ascent .expedition details {
+  padding: 18px 0;
+}
+.ascent .expedition .folio details {
+  border-color: #ffffff38;
+}
+.ascent .expedition img {
+  max-width: 100%;
+}
+.ascent .directory {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0 22px;
+  margin: 24px 0;
+}
+.ascent .directory a {
+  font-size: 0.88rem;
+  padding: 16px 0;
+}
+.ascent .site-footer {
+  display: block;
+  margin-top: 48px;
+  border-top: 1px solid var(--line);
+  padding: 36px 0;
+}
+.public-page header .site-links a {
+  margin: 0;
+}
+.public-page header .actions {
+  gap: 22px;
+}
+.public-page .journal {
+  background-size: 30% auto;
+  background-position: right center;
+  min-height: 340px;
+  padding: 60px 38% 60px 0 !important;
+  margin-bottom: 0;
+}
+.public-page .journal h1 {
+  font-size: clamp(2.3rem, 4.1vw, 4rem);
+  line-height: 1.12;
+  letter-spacing: -0.05em;
+}
+.public-page .journal p {
+  font-size: 1.04rem;
+  max-width: 620px;
+}
+.ascent .chapters {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 8%;
+  padding: 40px 0;
+  align-items: start;
+}
+.ascent .chapters nav {
+  display: grid;
+  align-items: start;
+  position: sticky;
+  top: 100px;
+  gap: 0;
+}
+.ascent .chapters nav a {
+  border-bottom: 1px solid var(--line);
+  padding: 12px 0;
+  margin: 0;
+}
+.ascent .chapters article {
+  padding: 26px 0;
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 100px;
+}
+.ascent .chapters article h3 {
+  font-size: 1.45rem;
+  margin: 0 0 12px;
+}
+.ascent .chapters article p {
+  font-size: 1rem;
+  line-height: 1.8;
+}
+.ascent .chapters article:last-child {
+  border: 0;
+}
+.ascent .chapters:is(.contact, .resources, .openings, .explore) {
+  display: block;
+  padding: 12px 0 28px;
+}
+.ascent .chapters.features article:nth-child(odd) {
+  padding-left: 25px;
+  border-left: 3px solid var(--emerald);
+}
+.ascent .chapters.how-it-works article {
+  position: relative;
+  padding-left: 32px;
+  border-left: 1px solid #87bbaa;
+}
+.ascent .chapters.how-it-works article:before {
+  content: "";
+  position: absolute;
+  left: -6px;
+  top: 32px;
+  border-radius: 50%;
+  background: var(--emerald);
+  width: 11px;
+  height: 11px;
+}
+.ascent .chapters.technology article:nth-child(3n) {
+  background: #e7f1e8;
+  padding: 24px;
+  border-radius: 10px;
+}
+.ascent .questions {
+  padding: 28px 0 54px;
+  max-width: 920px;
+}
+.ascent .questions summary {
+  font-size: 1.1rem;
+}
+.ascent .questions p {
+  margin-top: 12px;
+}
+.ascent .page-contact .composer {
+  max-width: 700px;
+  margin: 26px auto;
+}
+.ascent .reading-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.ascent .reading-list article {
+  border-radius: 12px;
+}
+.public-page .atlas,
+.public-page .finish {
+  margin: 24px 0;
+}
+.public-page .finish .fieldgrid {
+  margin-top: 20px;
+}
+.public-page .finish article.panel {
+  background: white;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.public-page .finish .panel small {
+  color: var(--accent);
+}
+@media (max-width: 1150px) {
+  .portal .pulse {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .portal .pulse a:nth-child(-n + 2) {
+    border-bottom: 1px solid var(--line);
+  }
+  .portal .guide .studio,
+  .portal .library .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .portal .guide .studio aside {
+    position: static;
+  }
+  .ascent .pathnav {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .ascent .directory {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (max-width: 900px) {
+  .workspace .content main {
+    padding: 24px 4% 48px;
+  }
+  .workspace .content header {
+    min-height: 60px;
+  }
+  .portal .exam-sheet > .row {
+    top: 60px;
+  }
+  .portal .splitview,
+  .portal .studio,
+  .portal .dashgrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .portal .auth form {
+    margin: auto;
+  }
+  .portal .auth-brand {
+    display: block;
+    margin-bottom: 28px;
+  }
+  .ascent .pathway,
+  .ascent .expedition,
+  .ascent .journey,
+  .ascent .samples,
+  .ascent .science > div {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .ascent .pathway article {
+    min-height: 0;
+  }
+  .ascent .summit {
+    gap: 4%;
+  }
+  .ascent .summit h1 {
+    font-size: 5.5vw;
+  }
+  .ascent .journal {
+    background: none;
+    padding: 40px 0 !important;
+    min-height: 0;
+  }
+  .ascent .chapters {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .ascent .chapters nav {
+    position: static;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 22px;
+  }
+  .public-page header .site-links {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .ascent .summit {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 34px 0;
+  }
+  .ascent .summit h1 {
+    font-size: clamp(2.45rem, 10.5vw, 4.3rem);
+  }
+  .ascent .summit .actions {
+    gap: 12px;
+  }
+  .ascent .bound {
+    width: 90%;
+  }
+  .ascent .pathway article {
+    padding: 26px;
+  }
+  .ascent .pathway article h3 {
+    font-size: 1.45rem;
+  }
+  .ascent .directory,
+  .ascent .reading-list {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .ascent .reading-list {
+    grid-template-columns: 1fr;
+  }
+  .ascent .directory a {
+    padding: 11px 0;
+  }
+  .ascent .float {
+    max-width: 220px;
+    padding: 14px;
+  }
+  .ascent .float h3 {
+    font-size: 1.15rem;
+  }
+  .ascent .float small {
+    font-size: 0.58rem;
+  }
+  .ascent header .bound {
+    height: 68px;
+  }
+  .public-page header .actions .primary {
+    display: none;
+  }
+  .portal .pulse a {
+    padding: 14px;
+  }
+  .portal .pulse a small,
+  .portal .pulse a span {
+    font-size: 0.77rem;
+  }
+  .portal .pulse a strong {
+    font-size: 1.5rem;
+  }
+  .portal .overview .desklinks {
+    grid-template-columns: 1fr 1fr;
+  }
+  .portal .overview .destination {
+    padding: 22px;
+    background-size: 55% auto;
+  }
+  .portal .overview .destination .ring {
+    width: 94px;
+    height: 94px;
+  }
+  .portal .overview .destination .ring strong {
+    font-size: 1.3rem;
+  }
+  .portal .overview .destination .ring div {
+    font-size: 0.63rem;
+  }
+  .portal .overview .destination h2 {
+    font-size: 1.6rem;
+  }
+  .portal .page-command fieldset,
+  .portal .page-applications fieldset {
+    grid-template-columns: 1fr;
+  }
+  .portal .career .bench {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .portal .career article.role {
+    padding: 16px;
+    gap: 10px;
+  }
+  .portal .ledger {
+    gap: 14px;
+    padding: 18px;
+  }
+  .portal .ledger strong {
+    font-size: 1.7rem;
+  }
+  .portal .ledger > div {
+    font-size: 0.8rem;
+  }
+  .portal .atlas .studio aside {
+    max-height: none;
+  }
+  .portal .mapview svg {
+    min-height: 0;
+  }
+  .portal .panel,
+  .portal .composer,
+  .portal .turn,
+  .portal .studio aside {
+    padding: 18px;
+  }
+  .portal .guide .switchline select {
+    min-width: 100%;
+    width: 100%;
+  }
+  .portal .document-preview .proof {
+    padding: 18px;
+  }
+  .portal .auth form {
+    padding: 24px 5%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::after,
+  *::before {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+@media print {
+  .portal .proof {
+    box-shadow: none !important;
+  }
+}

@@ -1,0 +1,260 @@
+.studio,
+.expedition,
+.reading-list,
+.directory,
+.desklinks {
+  display: grid;
+  gap: 22px;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+}
+.studio {
+  align-items: start;
+  margin: 20px 0;
+}
+.studio aside,
+.composer,
+.turn,
+.reading-list article {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: clamp(18px, 2vw, 32px);
+  border-radius: 20px;
+  overflow-wrap: anywhere;
+}
+.studio aside {
+  background: var(--wash);
+  max-height: 74vh;
+  overflow: auto;
+}
+.studio h2 {
+  font:
+    2.1rem Georgia,
+    serif;
+}
+.studio h3 {
+  font-size: 1.06rem;
+}
+.studio small,
+.journal small {
+  color: var(--accent);
+  letter-spacing: 0.08em;
+  font-weight: 800;
+}
+.studio p,
+.reading-list p {
+  font-size: 0.93rem;
+  margin: 10px 0;
+}
+.studio aside > a {
+  display: block;
+  margin-top: 20px;
+}
+.mapview {
+  background:
+    radial-gradient(#ffffff25 1px, transparent 1px) 0 0/19px 19px,
+    #102c28;
+  color: white;
+  padding: 16px;
+  border-radius: 22px;
+}
+.mapview svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: none;
+  cursor: grab;
+}
+.mapview sub {
+  color: #bce8d5;
+}
+.mapview button,
+.shortcut,
+.composer .actions button,
+.switchline button {
+  padding: 7px 12px;
+  border: 1px solid #819e905c;
+  border-radius: 9px;
+  font-size: 0.84rem;
+  text-transform: capitalize;
+}
+.vertex {
+  cursor: pointer;
+}
+.vertex circle {
+  pointer-events: auto;
+}
+.vertex:hover text {
+  fill: #bce8d5;
+}
+.atlas > .row,
+.switchline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 22px 0;
+}
+.atlas > .row > * {
+  flex: 1 1 170px;
+  min-width: 0;
+}
+.switchline select {
+  flex: 1;
+  min-width: 150px;
+}
+.composer textarea {
+  display: block;
+  min-height: 128px;
+  padding: 16px;
+  width: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  resize: vertical;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  margin: 15px 0;
+}
+.composer label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.87rem;
+  margin: 16px 0;
+}
+.composer input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  accent-color: #087f68;
+}
+.composer select {
+  width: auto;
+}
+.composer .MuiButton-root,
+.turn,
+.turn > button {
+  margin-top: 18px;
+}
+.turn summary {
+  font-size: 0.89rem;
+}
+.prose pre {
+  overflow: auto;
+  background: #102c28;
+  color: #bce8d5;
+  padding: 16px;
+}
+.trace > div {
+  border-left: 1px solid #83b4a1;
+  padding: 8px 0 12px 20px;
+  position: relative;
+}
+.trace > div:before {
+  content: "";
+  position: absolute;
+  left: -5px;
+  top: 15px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.trace h3 {
+  margin: 6px 0;
+}
+.palette {
+  padding: 20px;
+  display: grid;
+  gap: 9px;
+  width: min(420px, 75vw);
+}
+.palette a {
+  color: inherit;
+}
+.directory,
+.desklinks,
+.reading-list {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 26px 0;
+}
+.directory a,
+.desklinks a {
+  padding: 15px;
+  border-bottom: 1px solid var(--line);
+}
+.desklinks a {
+  font-size: 0.9rem;
+  background: var(--paper);
+  border-radius: 12px;
+}
+.journal {
+  background: url("/ascent.webp") center right/32% auto no-repeat;
+  padding-right: 39% !important;
+  margin-bottom: 32px;
+}
+.journal p,
+.expedition p {
+  margin: 20px 0;
+}
+.expedition {
+  grid-template-columns: 1fr 1fr;
+}
+.expedition summary {
+  color: white;
+}
+@media (max-width: 850px) {
+  .studio,
+  .reading-list,
+  .expedition,
+  .desklinks {
+    grid-template-columns: 100%;
+  }
+  .directory {
+    grid-template-columns: 1fr 1fr;
+    font-size: 0.85rem;
+    gap: 6px;
+  }
+  .journal {
+    background: none;
+    padding-right: 0 !important;
+  }
+  .studio aside {
+    max-height: none;
+  }
+  .shortcut {
+    display: none;
+  }
+  .desklinks {
+    gap: 4px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .desklinks a:hover,
+  .reading-list article:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow);
+  }
+  .reading-list article {
+    transition: transform 0.2s;
+  }
+}
+.content header .shortcut {
+  order: 1;
+  margin-left: auto;
+  margin-right: 18px;
+}
+.content header > .actions:last-of-type {
+  order: 2;
+}
+.contextbar {
+  margin-top: 26px;
+  padding: 18px 22px;
+  background: var(--wash);
+  border-radius: 16px;
+}
+.contextbar summary {
+  font-size: 0.9rem;
+}
+.contextbar p {
+  margin: 12px 0;
+}
